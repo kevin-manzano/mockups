@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NavegaIA - Prototipos</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-shell">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="#inicio" aria-label="NavegaIA inicio">
+          <span class="brand-mark">N</span>
+          <span>NavegaIA</span>
+        </a>
+        <div class="view-switch" role="tablist" aria-label="Tipo de prototipo">
+          <button class="view-tab active" type="button" data-view="low" role="tab" aria-selected="true">Baja resolucion</button>
+          <button class="view-tab" type="button" data-view="high" role="tab" aria-selected="false">Alta resolucion</button>
+          <button class="view-tab" type="button" data-view="evidence" role="tab" aria-selected="false">Evidencias</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="low" class="prototype-view active" aria-labelledby="low-title">
+        <div class="section-heading">
+          <p class="eyebrow">Prototipo 1</p>
+          <h1 id="low-title">Baja resolucion: flujo base de NavegaIA</h1>
+          <p>Wireframe rapido para validar secuencia, comprension de la propuesta de valor y pantallas principales antes de invertir en detalle visual.</p>
+        </div>
+
+        <div class="wireframe-layout">
+          <aside class="wireframe-map" aria-label="Mapa de navegacion de baja resolucion">
+            <h2>Mapa de flujo</h2>
+            <ol>
+              <li>Bienvenida</li>
+              <li>Acceso inicial</li>
+              <li>Diagnostico</li>
+              <li>Perfil y necesidad</li>
+              <li>Recomendacion</li>
+              <li>Ruta y prompts</li>
+              <li>Privacidad</li>
+              <li>Retroalimentacion</li>
+            </ol>
+          </aside>
+
+          <div class="wireframes" aria-label="Pantallas wireframe">
+            <article class="paper-screen">
+              <span class="screen-number">01</span>
+              <div class="sketch-logo"></div>
+              <h3>Pantalla de bienvenida</h3>
+              <div class="sketch-line wide"></div>
+              <div class="sketch-line"></div>
+              <button class="sketch-button" type="button">Comenzar</button>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">02</span>
+              <h3>Registro basico</h3>
+              <div class="sketch-input"></div>
+              <div class="sketch-input short"></div>
+              <div class="sketch-select"></div>
+              <button class="sketch-button" type="button">Continuar</button>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">03</span>
+              <h3>Diagnostico inicial</h3>
+              <div class="sketch-question"></div>
+              <div class="sketch-option"></div>
+              <div class="sketch-option"></div>
+              <div class="sketch-option"></div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">04</span>
+              <h3>Perfil o rol</h3>
+              <div class="sketch-grid">
+                <span>Estudiante</span>
+                <span>Empleado</span>
+                <span>Emprendedor</span>
+                <span>Adulto mayor</span>
+              </div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">05</span>
+              <h3>Necesidad</h3>
+              <div class="sketch-chip">Estudiar</div>
+              <div class="sketch-chip">Redactar</div>
+              <div class="sketch-chip">Crear contenido</div>
+              <div class="sketch-chip">Productividad</div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">06</span>
+              <h3>Recomendacion</h3>
+              <div class="sketch-card"></div>
+              <div class="sketch-card small"></div>
+              <div class="arrow-note">Herramienta sugerida + motivo</div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">07</span>
+              <h3>Ruta de aprendizaje</h3>
+              <div class="step-line">1. Conoce la herramienta</div>
+              <div class="step-line">2. Aprende a preguntar</div>
+              <div class="step-line">3. Practica</div>
+              <div class="step-line">4. Verifica informacion</div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">08</span>
+              <h3>Prompts y seguridad</h3>
+              <div class="sketch-textarea"></div>
+              <div class="sketch-line"></div>
+              <div class="sketch-line short"></div>
+            </article>
+
+            <article class="paper-screen">
+              <span class="screen-number">09</span>
+              <h3>Encuesta final</h3>
+              <div class="sketch-rating">1 2 3 4 5</div>
+              <div class="sketch-textarea small"></div>
+              <button class="sketch-button" type="button">Enviar</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="high" class="prototype-view" aria-labelledby="high-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Prototipo 2</p>
+          <h1 id="high-title">Alta resolucion: simulacion interactiva</h1>
+          <p>Experiencia navegable para probar el diagnostico, las recomendaciones y la ruta de aprendizaje personalizada.</p>
+        </div>
+
+        <div class="product-layout">
+          <aside class="side-panel" aria-label="Perfil y progreso">
+            <div class="profile-card">
+              <span class="avatar" aria-hidden="true">IA</span>
+              <div>
+                <strong id="profileName">Invitado</strong>
+                <p id="profileMeta">Completa el diagnostico</p>
+              </div>
+            </div>
+            <div class="progress-block">
+              <div class="progress-label">
+                <span>Progreso</span>
+                <strong id="progressText">0%</strong>
+              </div>
+              <div class="progress-track"><span id="progressBar"></span></div>
+            </div>
+            <nav class="side-nav" aria-label="Modulos del prototipo">
+              <button class="module-link active" type="button" data-module="start">Inicio</button>
+              <button class="module-link" type="button" data-module="diagnostic">Diagnostico</button>
+              <button class="module-link" type="button" data-module="recommendation">Recomendador</button>
+              <button class="module-link" type="button" data-module="route">Ruta</button>
+              <button class="module-link" type="button" data-module="promptLab">Laboratorio</button>
+              <button class="module-link" type="button" data-module="safety">Privacidad</button>
+              <button class="module-link" type="button" data-module="support">Soporte</button>
+              <button class="module-link" type="button" data-module="feedback">Retroalimentacion</button>
+            </nav>
+          </aside>
+
+          <div class="phone-frame" aria-live="polite">
+            <section class="module-screen active" id="module-start">
+              <div class="hero-panel" id="inicio">
+                <div class="logo-large">NavegaIA</div>
+                <h2>Aprende a usar inteligencia artificial con una ruta clara y segura.</h2>
+                <p>La plataforma orienta a cada usuario segun su nivel, rol y necesidad: estudiar, redactar, investigar, crear contenido o mejorar productividad.</p>
+                <button class="primary-action" type="button" data-go="diagnostic">Iniciar experiencia</button>
+              </div>
+              <form class="login-panel" id="loginForm">
+                <label>
+                  Nombre
+                  <input id="nameInput" name="name" type="text" placeholder="Ej. Maria" autocomplete="name">
+                </label>
+                <label>
+                  Rango de edad
+                  <select id="ageInput" name="age">
+                    <option>18-25</option>
+                    <option>26-40</option>
+                    <option>41-60</option>
+                    <option>61+</option>
+                  </select>
+                </label>
+                <button class="secondary-action" type="submit">Guardar perfil</button>
+              </form>
+            </section>
+
+            <section class="module-screen" id="module-diagnostic">
+              <div class="screen-title">
+                <p class="eyebrow">Diagnostico interactivo</p>
+                <h2>Cuéntanos como usas la IA</h2>
+              </div>
+              <form id="diagnosticForm" class="stacked-form">
+                <fieldset>
+                  <legend>Rol principal</legend>
+                  <div class="segmented" data-field="role">
+                    <button type="button" data-value="Estudiante">Estudiante</button>
+                    <button type="button" data-value="Empleado">Empleado</button>
+                    <button type="button" data-value="Independiente">Independiente</button>
+                    <button type="button" data-value="Adulto mayor">Adulto mayor</button>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Necesidad principal</legend>
+                  <div class="option-grid" data-field="need">
+                    <button type="button" data-value="estudiar">Estudiar</button>
+                    <button type="button" data-value="redactar">Redactar textos</button>
+                    <button type="button" data-value="crear">Crear contenido</button>
+                    <button type="button" data-value="investigar">Buscar informacion</button>
+                    <button type="button" data-value="productividad">Productividad</button>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Experiencia actual con IA</legend>
+                  <label class="range-label">
+                    <span>Principiante</span>
+                    <input id="levelInput" type="range" min="1" max="3" value="1">
+                    <span>Avanzado</span>
+                  </label>
+                </fieldset>
+                <button class="primary-action" type="submit">Ver recomendacion</button>
+              </form>
+            </section>
+
+            <section class="module-screen" id="module-recommendation">
+              <div class="screen-title">
+                <p class="eyebrow">Recomendador</p>
+                <h2 id="recommendationTitle">Tu herramienta sugerida</h2>
+              </div>
+              <article class="recommendation-card">
+                <span class="tool-badge" id="toolBadge">ChatGPT</span>
+                <h3 id="toolName">ChatGPT</h3>
+                <p id="toolReason">Ideal para iniciar conversaciones guiadas, redactar textos y practicar preguntas claras.</p>
+                <div class="metric-row">
+                  <span>Nivel recomendado</span>
+                  <strong id="toolLevel">Principiante</strong>
+                </div>
+                <div class="metric-row">
+                  <span>Actividad</span>
+                  <strong id="toolNeed">Redactar</strong>
+                </div>
+              </article>
+              <button class="primary-action" type="button" data-go="route">Abrir ruta personalizada</button>
+            </section>
+
+            <section class="module-screen" id="module-route">
+              <div class="screen-title">
+                <p class="eyebrow">Ruta de aprendizaje</p>
+                <h2>Plan recomendado por etapas</h2>
+              </div>
+              <div class="learning-path">
+                <button class="path-step completed" type="button">
+                  <span>1</span>
+                  <strong>Conoce la herramienta</strong>
+                  <small>Que puede hacer y cuando usarla.</small>
+                </button>
+                <button class="path-step active" type="button">
+                  <span>2</span>
+                  <strong>Aprende a preguntar</strong>
+                  <small>Define contexto, tarea y resultado esperado.</small>
+                </button>
+                <button class="path-step" type="button">
+                  <span>3</span>
+                  <strong>Practica con ejemplos</strong>
+                  <small>Completa una actividad guiada.</small>
+                </button>
+                <button class="path-step" type="button">
+                  <span>4</span>
+                  <strong>Verifica la informacion</strong>
+                  <small>Contrasta fuentes y revisa sesgos.</small>
+                </button>
+              </div>
+            </section>
+
+            <section class="module-screen" id="module-promptLab">
+              <div class="screen-title">
+                <p class="eyebrow">Laboratorio de prompts</p>
+                <h2>Mejora una instruccion</h2>
+              </div>
+              <label class="prompt-box">
+                Prompt inicial
+                <textarea id="promptInput" rows="5">Ayudame a estudiar inteligencia artificial.</textarea>
+              </label>
+              <button class="primary-action" id="improvePrompt" type="button">Mejorar prompt</button>
+              <div class="prompt-result" id="promptResult">
+                Escribe una instruccion y presiona mejorar para ver una version mas clara.
+              </div>
+            </section>
+
+            <section class="module-screen" id="module-safety">
+              <div class="screen-title">
+                <p class="eyebrow">Privacidad y verificacion</p>
+                <h2>Uso responsable de IA</h2>
+              </div>
+              <div class="safety-list">
+                <article>
+                  <strong>Protege datos personales</strong>
+                  <p>No ingreses documentos, claves, datos financieros ni informacion sensible.</p>
+                </article>
+                <article>
+                  <strong>Verifica fuentes</strong>
+                  <p>Contrasta respuestas importantes con fuentes oficiales o materiales academicos.</p>
+                </article>
+                <article>
+                  <strong>Revisa antes de publicar</strong>
+                  <p>Evalua exactitud, tono, sesgos y derechos de autor del contenido generado.</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="module-screen" id="module-support">
+              <div class="screen-title">
+                <p class="eyebrow">Chatbot de soporte</p>
+                <h2>Orientacion rapida</h2>
+              </div>
+              <div class="chat-window" id="chatWindow">
+                <p class="bot-message">Hola, soy el asistente de NavegaIA. Puedo explicarte que herramienta usar o derivarte a un asesor humano.</p>
+              </div>
+              <form class="chat-form" id="chatForm">
+                <input id="chatInput" type="text" placeholder="Escribe tu duda">
+                <button type="submit">Enviar</button>
+              </form>
+            </section>
+
+            <section class="module-screen" id="module-feedback">
+              <div class="screen-title">
+                <p class="eyebrow">Panel de progreso</p>
+                <h2>Resultados y retroalimentacion</h2>
+              </div>
+              <div class="dashboard-grid">
+                <article><strong id="completedModules">2</strong><span>modulos completados</span></article>
+                <article><strong id="userLevel">Principiante</strong><span>nivel actual</span></article>
+                <article><strong>Certificado</strong><span>disponible al 100%</span></article>
+              </div>
+              <form class="stacked-form">
+                <label>
+                  Satisfaccion con la ruta
+                  <input id="satisfactionInput" type="range" min="1" max="5" value="4">
+                </label>
+                <label>
+                  Comentario
+                  <textarea rows="3" placeholder="Que mejorarias?"></textarea>
+                </label>
+                <button class="secondary-action" type="button">Enviar retroalimentacion</button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="evidence" class="prototype-view" aria-labelledby="evidence-title">
+        <div class="section-heading">
+          <p class="eyebrow">Trazabilidad</p>
+          <h1 id="evidence-title">Evidencias de implementacion</h1>
+          <p>Relación entre las funcionalidades solicitadas y las secciones implementadas en los prototipos.</p>
+        </div>
+        <div class="evidence-grid">
+          <article class="evidence-card">
+            <h2>Baja resolucion</h2>
+            <ul>
+              <li>Bienvenida, registro y diagnostico: pantallas 01 a 03 del wireframe.</li>
+              <li>Perfil y necesidad: pantallas 04 y 05.</li>
+              <li>Recomendacion de herramientas: pantalla 06.</li>
+              <li>Ruta basica y modulo de prompts: pantallas 07 y 08.</li>
+              <li>Privacidad y retroalimentacion: pantallas 08 y 09.</li>
+            </ul>
+          </article>
+          <article class="evidence-card">
+            <h2>Alta resolucion</h2>
+            <ul>
+              <li>Identidad visual: logo, colores, tipografia y mensaje inicial.</li>
+              <li>Registro e inicio: formulario de nombre y edad.</li>
+              <li>Diagnostico: seleccion de rol, necesidad y nivel.</li>
+              <li>Perfil: panel lateral con rol, necesidad y avance.</li>
+              <li>Recomendador: tarjeta personalizada con herramienta y motivo.</li>
+              <li>Ruta, laboratorio, privacidad, chatbot y panel de progreso: modulos navegables.</li>
+            </ul>
+          </article>
+          <article class="evidence-card">
+            <h2>Dimensiones del prototipo</h2>
+            <ul>
+              <li>Forma fisica: wireframes digitales y maqueta web adaptable.</li>
+              <li>Precision: baja fidelidad esquematica y alta fidelidad con componentes realistas.</li>
+              <li>Interactividad: recorrido guiado en baja resolucion y clics/formularios simulados en alta.</li>
+              <li>Evolucion: base para pruebas, iteracion y posterior Producto Minimo Viable.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
