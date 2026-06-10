@@ -15,13 +15,13 @@ Abre `index.html` en el navegador. No requiere instalacion ni servidor local.
 Para descargar una copia local del proyecto desde GitHub, usa:
 
 ```bash
-git clone https://github.com/jhossedmolina/NavegaIA.git
+git clone https://github.com/kevin-manzano/mockups.git
 cd NavegaIA
 ```
 
 Tambien puedes abrir el repositorio en el navegador desde:
 
-[https://github.com/jhossedmolina/NavegaIA.git](https://github.com/jhossedmolina/NavegaIA.git)
+[https://github.com/kevin-manzano/mockups.git](https://github.com/kevin-manzano/mockups.git)
 
 ## Que incluye
 
