@@ -16,7 +16,7 @@ Para descargar una copia local del proyecto desde GitHub, usa:
 
 ```bash
 git clone https://github.com/kevin-manzano/mockups.git
-cd NavegaIA
+cd mockups
 ```
 
 Tambien puedes abrir el repositorio en el navegador desde:
